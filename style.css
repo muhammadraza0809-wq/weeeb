@@ -1,0 +1,478 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    background: #f0fdf4;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #16a34a;
+    padding: 15px 30px;
+    color: white;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(to right, #22c55e, #4ade80);
+    color: white;
+}
+
+.header h1 {
+    font-size: 35px;
+}
+
+.header p {
+    margin-top: 10px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    color: #16a34a;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.btn:hover {
+    background: #dcfce7;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* PRODUK UNGGULAN */
+.unggulan {
+    text-align: center;
+    padding: 40px;
+}
+
+.card {
+    width: 250px;
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* PRODUK */
+.produk {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.list-produk {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+    gap: 20px;
+}
+
+/* ITEM */
+.item {
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.item h3 {
+    margin: 10px 0 5px;
+}
+
+.item p {
+    font-size: 14px;
+}
+
+/* HOVER */
+.item:hover {
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #16a34a;
+    color: white;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+.lokasi {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.map {
+    margin-top: 20px;
+}
+.lokasi {
+    text-align: center;
+    padding: 40px 20px;
+}
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #fff6f0, #ffe0cc);
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+    background: rgba(255, 126, 95, 0.8);
+    color: white;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    position: relative;
+}
+
+/* underline animasi */
+.menu a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: white;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://source.unsplash.com/1600x900/?satay,indonesian-food') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-text {
+    color: white;
+    animation: fadeUp 1.5s ease;
+}
+
+.hero-text h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+.btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #1fc0b8, #29a99a);
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* ABOUT */
+.about {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* PRODUK */
+.produk {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.produk-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* CARD GLASS EFFECT */
+.card {
+    width: 260px;
+    border-radius: 20px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.7);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: 0.4s;
+    animation: fadeUp 1s ease;
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px 0 5px;
+}
+
+.card p {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* hover effect lebih smooth */
+.card:hover {
+    transform: translateY(-12px) scale(1.03);
+}
+
+/* CTA */
+.cta {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(90deg, #9adb44, #32d8b4);
+    color: white;
+}
+
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ANIMASI */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .hero-text h2 {
+        font-size: 32px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+
+    .produk-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.order-box {
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+input {
+    padding: 8px;
+    width: 80px;
+    margin: 10px 0;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: orange;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 40px;
+}
+
+.item {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.item input {
+    width: 60px;
+    padding: 5px;
+    margin-top: 10px;
+    text-align: center;
+}
+button {
+    padding: 10px 20px;
+    margin: 20px;
+    border: none;
+    background: orange;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.struk {
+    margin: 30px auto;
+    width: 300px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: left;
+}
+/* LOGIN */
+.login-container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 30px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.login-container .btn {
+    width: 100%;
+    padding: 10px;
+    background: teal;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-container .btn:hover {
+    background: darkcyan;
+}
+
+#pesan {
+    color: red;
+    margin-top: 10px;
+}

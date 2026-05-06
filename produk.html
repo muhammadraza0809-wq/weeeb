@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk Makanan</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="nevbar">
+        <div class="logo">Mau makan apa hari ini</div>
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="produk.html">Produk</a>
+            <a href="lokasi.html">Lokasi</a>
+        </div>
+    </nav>     
+
+    <h1>Daftar Menu Makanan</h1>
+
+    <section class="produk">
+        <div class="list-produk">
+
+            <div class="item">
+                <img src="sate kambing.png">
+                <h3>Sate Kambing</h3>
+                <p>Rp 30.000</p>
+            </div>
+
+            <div class="item">
+                <img src="sate ayam.png">
+                <h3>Sate Ayam</h3>
+                <p>Rp 20.000</p>
+            </div>
+
+            <div class="item">
+                <img src="sate padang.png">
+                <h3>Sate Padang</h3>
+                <p>Rp 25.000</p>
+            </div>
+
+            <div class="item">
+                <img src="bakso.png">
+                <h3>Bakso</h3>
+                <p>Rp 15.000</p>
+            </div>
+
+            <div class="item">
+                <img src="nasi goreng.png">
+                <h3>Nasi Goreng</h3>
+                <p>Rp 18.000</p>
+            </div>
+
+            
+        </div>
+    </section>
+
+</body>
+</html>
+<h1>Pesan Sate Nusantara</h1>
+
+<div class="container">
+
+    <div class="item">
+        <h3>Sate Ayam</h3>
+        <p>Rp 20.000</p>
+        <input type="number" id="ayam" value="0" min="0" oninput="hitungTotal()">
+    </div>
+
+    <div class="item">
+        <h3>Sate Kambing</h3>
+        <p>Rp 30.000</p>
+        <input type="number" id="kambing" value="0" min="0" oninput="hitungTotal()">
+    </div>
+
+    <div class="item">
+        <h3>Sate Padang</h3>
+        <p>Rp 25.000</p>
+        <input type="number" id="padang" value="0" min="0" oninput="hitungTotal()">
+    </div>
+    <div class="item">
+    <h3>Nasi Goreng</h3>
+    <p>Rp 18.000</p>
+    <input type="number" id="nasigoreng" value="0" min="0" oninput="hitungTotal()">
+</div>
+
+</div>
+
+<h2>Total: Rp <span id="total">0</span></h2>
+
+<button onclick="buatStruk()">Buat Struk</button>
+
+<hr>
+
+<!-- STRUK -->
+<div id="struk" class="struk"></div>
+
+<script>
+function formatRupiah(angka) {
+    return angka.toLocaleString("id-ID");
+}
+
+function hitungTotal() {
+    let ayam = document.getElementById("ayam").value;
+    let kambing = document.getElementById("kambing").value;
+    let padang = document.getElementById("padang").value;
+
+    let total = (ayam * 20000) + (kambing * 30000) + (padang * 25000);
+
+    document.getElementById("total").innerText = formatRupiah(total);
+}
+
+function buatStruk() {
+    let ayam = document.getElementById("ayam").value;
+    let kambing = document.getElementById("kambing").value;
+    let padang = document.getElementById("padang").value;
+
+    let total = (ayam * 20000) + (kambing * 30000) + (padang * 25000);
+
+    let isi = `
+        <h2>🧾 STRUK PEMBELIAN</h2>
+        <p>Sate Nusantara</p>
+        <hr>
+        <p>Sate Ayam: ${ayam} x 20.000</p>
+        <p>Sate Kambing: ${kambing} x 30.000</p>
+        <p>Sate Padang: ${padang} x 25.000</p>
+        <hr>
+        <h3>Total: Rp ${formatRupiah(total)}</h3>
+        <p>Terima kasih 🙏</p>
+        <button onclick="window.print()">Print</button>
+    `;
+
+    document.getElementById("struk").innerHTML = isi;
+}
+</script>
